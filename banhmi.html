@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ban Banh Mi</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+a {
+    text-decoration: none;
+    color: gray;
+    font-weight: bold;
+    transition: 0.3s; 
+    padding: 5px 8px;
+    background-color: beige;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+}
+a:hover {
+    color: #c6933d;
+}
+button {
+    border-radius: 12px;
+    background-color: burlywood;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #c6933d;
+    color: #fff;
+}
+
+/* TOPBAR */
+.topbar {
+    background-color: pink;
+    color: #fff;
+    font-size: 13px;
+    padding: 5px 20px;
+}
+.topbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* TWOBAR */
+.twobar {
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.twobar .logo img {
+    width: 65px;
+}
+.twobar .right {
+    display: flex;
+    gap: 10px;
+    font-size: 11px;
+}
+
+/* BOX1 */
+.box1 {
+    text-align: center;
+    padding: 20px 10px;
+}
+.box1 .muc1 {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.box1 .muc1 div {
+    text-align: center;
+    transition: transform 0.3s;
+}
+.box1 .muc1 div:hover {
+    transform: scale(1.1);
+}
+.box1 .muc1 img {
+    width: 100px;
+    border-radius: 50%;
+    background-color: rgb(184,146,97);
+}
+
+/* BOX2 */
+.box2 {
+    text-align: center;
+    background-color: rgb(75, 71, 71);
+    padding: 25px 10px;
+    color: white;
+}
+.box2 h5 {
+    margin-bottom: 15px;
+}
+.mucluc1 {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.mucluc1 .item {
+    width: 200px;
+    background-color: bisque;
+    padding: 10px;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.mucluc1 .item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.mucluc1 .item img {
+    width: 100%;
+    border-radius: 5px;
+}
+.mucluc1 .item p {
+    margin: 5px 0;
+}
+.mucluc1 .item del {
+    color: gray;
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+    <div class="topbar-content">
+        <span>Cong ty banh mi so 1 the gioi</span>
+        <span class="right">d/c: 123 duong 36 p.5 q2 | Email: keaynn2006 | Hotline: 02202020</span>
+    </div>
+</div>
+
+<div class="twobar">
+    <div class="logo"><img src="https://marketplace.canva.com/EAF2Mg3ymh8/2/0/1600w/canva-m%C3%A0u-be-c%E1%BB%95-%C4%91i%E1%BB%83n-h%C3%ACnh-tr%C3%B2n-th%E1%BB%9Di-trang-logo-vbzFxt4nmC8.jpg" alt="Logo"></div>
+    <div class="right">
+        <a href="#">Trang chu</a>
+        <a href="#">Gioi thieu</a>
+        <a href="#">Bang gia</a>
+        <a href="#">Tin tuc</a>
+        <a href="#">Uu dai</a>
+        <a href="#">Lien he</a>
+        <a href="#">Tu van</a>
+    </div>
+</div>
+
+<div class="box1"> 
+    <h3>Chao mung den cua hang banh mi</h3>
+    <div class="muc1">
+        <div><img src="https://instandeebinhthanh.com/wp-content/uploads/2025/01/hinh-anh-ngoi-sao-dep-nhat.jpg" alt=""><p>Dang cap</p></div>
+        <div><img src="https://instandeebinhthanh.com/wp-content/uploads/2025/01/hinh-anh-ngoi-sao-dep-nhat.jpg" alt=""><p>Thuong hang</p></div>
+        <div><img src="https://instandeebinhthanh.com/wp-content/uploads/2025/01/hinh-anh-ngoi-sao-dep-nhat.jpg" alt=""><p>Gia re</p></div>
+        <div><img src="https://instandeebinhthanh.com/wp-content/uploads/2025/01/hinh-anh-ngoi-sao-dep-nhat.jpg" alt=""><p>Chat luong</p></div>
+    </div>
+</div>
+
+<div class="box2">
+    <h5>Sieu giam gia</h5>
+    <div class="mucluc1">
+        <div class="item"><p><del>150.000d</del> 100.000d</p><img src="https://png.pngtree.com/png-vector/20251030/ourlarge/pngtree-baguette-sandwich-with-lettuce-tomato-and-cheese-on-board-png-image_17847017.webp" alt=""><p>Banh my loai 1</p><button>Mua ngay</button></div>
+        <div class="item"><p><del>150.000d</del> 100.000d</p><img src="https://png.pngtree.com/png-vector/20240720/ourlarge/pngtree-homemade-freshly-baked-baguette-with-a-soft-interior-png-image_13146320.png" alt=""><p>Banh my loai 2</p><button>Mua ngay</button></div>
+        <div class="item"><p><del>150.000d</del> 100.000d</p><img src="https://img.pikbest.com/origin/10/42/28/47jpIkbEsTcmC.jpg!w700wp" alt=""><p>Banh my loai 3</p><button>Mua ngay</button></div>
+        <div class="item"><p><del>150.000d</del> 100.000d</p><img src="https://img.pikbest.com/origin/10/42/28/47jpIkbEsTcmC.jpg!w700wp" alt=""><p>Banh my loai 4</p><button>Mua ngay</button></div>
+    </div>
+</div>
+
+</body>
+</html>
